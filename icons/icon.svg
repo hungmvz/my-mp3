@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <!-- a gap around the notes cut out of the M -->
+    <mask id="gap" maskUnits="userSpaceOnUse" x="-100" y="-100" width="400" height="400">
+      <rect x="-100" y="-100" width="400" height="400" fill="#fff"/>
+      <use href="#notes" fill="#000" stroke="#000" stroke-width="16" stroke-linejoin="round"/>
+    </mask>
+  </defs>
+  <rect width="180" height="180" fill="#000"/>
+  <g transform="translate(90 91) scale(.7304) translate(-109.88 -79.5)" fill="#fff" stroke="#fff">
+    <path mask="url(#gap)" d="M28 140V40H62L90 92L118 40H152V140H124V84L102 124H78L56 84V140Z" stroke-width="6" stroke-linejoin="round"/>
+    <g id="notes" transform="translate(118 2) scale(.5)">
+      <ellipse cx="60" cy="128" rx="18" ry="13.5" transform="rotate(-20 60 128)"/>
+      <ellipse cx="126" cy="114" rx="18" ry="13.5" transform="rotate(-20 126 114)"/>
+      <rect x="67.5" y="50" width="10" height="78"/>
+      <rect x="133.5" y="36" width="10" height="78"/>
+      <path d="M67.5 48L143.5 34V56L67.5 70Z" stroke-width="3" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
